@@ -49,7 +49,6 @@ export const projects = [
     category: 'personal',
     status: 'in-progress',
     featured: true,
-    github: 'https://github.com/benshi-jar/claim-investigator',
     // No screenshot yet; the card shows a placeholder frame until one is added here.
   },
   {
@@ -57,10 +56,10 @@ export const projects = [
     title: 'Practice Ledger',
     tagline: 'Track coding practice with structured sessions and persistent data.',
     summary:
-      'A desktop tracker for coding sessions with filtering, sorting, editing, and total-time and longest-session analytics.',
+      'A Java/Swing desktop app to log coding practice, with topic filters, sorting, and total-time stats.',
     highlights: [
-      'Gson JSON persistence with stable IDs and immutable sessions',
-      'Input validation and automated save/load checks',
+      "Saves to JSON with Gson; save/load checks confirm a broken or missing file can't replace good data",
+      "Immutable sessions with stable IDs, so sorting or deleting never changes an entry's identity",
     ],
     tech: ['Java', 'Swing', 'Gson'],
     category: 'personal',
@@ -77,6 +76,48 @@ export const projects = [
     ],
   },
   {
+    slug: 'twittor-follow-graph',
+    title: 'Twittor Follow Graph',
+    summary:
+      'A follow graph for a small social network, stored as an adjacency matrix, that finds shortest paths, every path between two users, and follow loops.',
+    highlights: [
+      'Floyd-Warshall shortest paths, plus DFS to list every path and every loop',
+      'Sorts users by name, followers, or following with custom comparators; saves the graph between runs with Java serialization',
+    ],
+    tech: ['Java', 'Directed Graphs', 'JUnit 5'],
+    category: 'coursework',
+    course: 'CSE 214',
+    status: 'complete',
+  },
+  {
+    slug: 'authorship-analyzer',
+    title: 'Authorship Text Analyzer',
+    summary:
+      'A Java authorship-detection tool that compares a folder of texts with cosine similarity on word frequencies.',
+    highlights: [
+      'Hash-table word counts with stop-word filtering',
+      'Matched same-author stories (Doyle 63%, Lovecraft 59%)',
+    ],
+    tech: ['Java', 'Hash Tables', 'JUnit 5'],
+    category: 'coursework',
+    course: 'CSE 214',
+    status: 'complete',
+  },
+  {
+    slug: 'food-pyramid',
+    title: 'Food Web Simulator',
+    summary:
+      'A food-web simulator on a ternary tree in Java; users walk a cursor through species to add, remove, or move them.',
+    highlights: [
+      'Ecosystem rules enforced with four custom exceptions',
+      'JUnit 5 tests that caught every faulty grader build',
+    ],
+    tech: ['Java', 'Ternary Trees', 'JUnit 5'],
+    category: 'coursework',
+    course: 'CSE 214',
+    status: 'complete',
+  },
+  {
     slug: 'block-tracer',
     title: 'Block Tracer',
     summary:
@@ -86,31 +127,6 @@ export const projects = [
       'Custom print directives and JUnit 5 edge-case tests',
     ],
     tech: ['Java', 'Stack ADT', 'JUnit 5'],
-    category: 'coursework',
-    course: 'CSE 214',
-    status: 'complete',
-  },
-  {
-    slug: 'wordle',
-    title: 'Wordle Game',
-    summary:
-      'A complete Wordle-style desktop game with custom graphics, keyboard input and game-state logic.',
-    highlights: [
-      'Two-pass duplicate-letter evaluation',
-      'Tile and keyboard feedback, win/loss tracking',
-    ],
-    tech: ['Java', 'Swing'],
-    category: 'coursework',
-    context: 'AP Computer Science A Final Project',
-    status: 'complete',
-  },
-  {
-    slug: 'music-playlist',
-    title: 'Music Playlist',
-    summary:
-      'A playlist backed by a doubly linked list, with insertion, removal and traversal in both directions.',
-    highlights: ['Previous/next, shuffle and WAV playback', 'Careful pointer updates and edge cases'],
-    tech: ['Java', 'Doubly Linked Lists'],
     category: 'coursework',
     course: 'CSE 214',
     status: 'complete',
@@ -130,17 +146,28 @@ export const projects = [
     status: 'complete',
   },
   {
-    slug: 'food-pyramid',
-    title: 'Food Pyramid Tree',
+    slug: 'music-playlist',
+    title: 'Music Playlist',
     summary:
-      'An interactive ecological food pyramid modeled as a ternary tree, where each node is a species and its children are its prey.',
-    highlights: [
-      'Cursor-based navigation, food chains and plant listings',
-      'Diet rules enforced with custom exceptions, plus JUnit 5 tests',
-    ],
-    tech: ['Java', 'Ternary Trees', 'JUnit 5'],
+      'A playlist backed by a doubly linked list, with insertion, removal and traversal in both directions.',
+    highlights: ['Previous/next, shuffle and WAV playback', 'Careful pointer updates and edge cases'],
+    tech: ['Java', 'Doubly Linked Lists'],
     category: 'coursework',
     course: 'CSE 214',
+    status: 'complete',
+  },
+  {
+    slug: 'wordle',
+    title: 'Wordle Game',
+    summary:
+      'A complete Wordle-style desktop game with custom graphics, keyboard input and game-state logic.',
+    highlights: [
+      'Two-pass duplicate-letter evaluation',
+      'Tile and keyboard feedback, win/loss tracking',
+    ],
+    tech: ['Java', 'Swing'],
+    category: 'coursework',
+    context: 'AP Computer Science A Final Project',
     status: 'complete',
   },
 ];
