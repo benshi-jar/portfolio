@@ -5,8 +5,8 @@
 // learning: short labels
 
 export const currently = {
-  updated: '2026-10',
+  updated: '2026-12',
   building: [{ project: 'claim-investigator', note: 'A Chrome extension for investigating claims with real evidence' }],
-  taking: ['CSE 113', 'CSE 214', 'AMS 210', 'HON 105'],
-  learning: ['JavaScript', 'Chrome extension development', 'Data structures'],
+  taking: ['CSE 220', 'CSE 213', 'AMS 310', 'WRT 102', 'HON 200'],
+  learning: ['C', 'JavaScript', 'Chrome extension development'],
 };

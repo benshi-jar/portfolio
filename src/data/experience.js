@@ -14,8 +14,9 @@ export const experience = [
     start: '2026-06',
     end: '2026-08',
     bullets: [
-      'Assembled window frames and receptors using measurements, hand and power tools, gaskets, silicone and protective tape.',
-      'Followed production procedures and inspected finished assemblies for measurement accuracy, quality and defects.',
+      'Assembled window frames and receptors using measurements, hand/power tools, gaskets, silicone, and protective tape.',
+      'Operated a CNC machine and followed technical drawings to build window frame assemblies to exact specifications.',
+      'Produced hundreds of units on a small team, following set procedures and inspecting work for accuracy and defects.',
     ],
   },
   {
@@ -29,9 +30,9 @@ export const experience = [
       { start: '2025-01', end: '2025-04' },
     ],
     bullets: [
-      'Processed and maintained 1,000+ confidential client files in a high-volume tax office.',
-      'Used ATOM and Onvio for client notes, portal activity, document uploads and confidential financial records.',
-      'Handled client calls, requested missing documents, coordinated return pickups and scheduled appointments.',
+      'Handled 1,000+ confidential client tax files over two tax seasons, keeping client records accurate in ATOM and Onvio.',
+      'Served about 15 walk-in clients daily, and 30+ daily when processing online client submissions in the Onvio portal.',
+      'Answered client calls, contacted clients for missing documents, and coordinated appointments and tax return pickups.',
     ],
     tags: ['ATOM', 'Onvio'],
   },
@@ -44,8 +45,7 @@ export const experience = [
     start: '2024',
     end: '2026',
     bullets: [
-      'As vice president (2025–2026), coordinated events and led development of a student math tutoring initiative.',
-      'Worked with fellow officers to connect students with peer tutors and resources.',
+      'As vice president (2025-2026), led a new peer math tutoring program and helped run club events.',
     ],
   },
   {
@@ -57,8 +57,8 @@ export const experience = [
     start: '2022',
     end: '2026',
     bullets: [
-      'As chapter leader (2024–2026), helped lead about 30 teens and collaborated on chapter events.',
-      'Spoke to groups and supported outreach, event planning and member engagement.',
+      'Helped lead a chapter of about 30 teens as chapter leader from 2024 to 2026, organizing activities and chapter events.',
+      'Gave a talk on Jewish identity and pride at a Shabbaton, and spoke to groups at chapter events.',
     ],
   },
   {
@@ -70,8 +70,7 @@ export const experience = [
     start: '2023',
     end: '2026',
     bullets: [
-      'Represented Ward Melville at the UPenn PClassic programming competition.',
-      'Solved timed programming problems as a team using algorithmic reasoning and debugging.',
+      "Competed for Ward Melville at UPenn's PClassic programming contest, solving timed problems as a team.",
     ],
   },
 ];

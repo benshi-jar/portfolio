@@ -17,6 +17,11 @@ export const education = [
       { code: 'CSE 214', name: 'Data Structures', term: 'Fall 2026' },
       { code: 'AMS 210', name: 'Applied Linear Algebra', term: 'Fall 2026' },
       { code: 'HON 105', name: 'Exploration of Human Knowledge', term: 'Fall 2026' },
+      { code: 'CSE 220', name: 'Systems Fundamentals I', term: 'Spring 2027' },
+      { code: 'CSE 213', name: 'Foundations of Computer Science II', term: 'Spring 2027' },
+      { code: 'AMS 310', name: 'Survey of Probability and Statistics', term: 'Spring 2027' },
+      { code: 'WRT 102', name: 'Intermediate Writing Workshop', term: 'Spring 2027' },
+      { code: 'HON 200', name: 'Multiple Disciplinary Approaches', term: 'Spring 2027' },
     ],
   },
   {
